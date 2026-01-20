@@ -73,9 +73,7 @@ Projeto experimental focado em automação e inteligência artificial.
 
 ## 📫 Contato
 
-- 💼 LinkedIn: (adicione aqui)
-- 📧 Email: (adicione aqui)
-- 🌐 Portfólio: (opcional)
+- 📧 Email: (fernandes_psi@hotmail.com)
 
 ---
 
